@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1795778430877,
+      "tag": "0000_kord_ops_core",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1795779185001,
+      "tag": "0001_location_null_safety",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1795779448432,
+      "tag": "0002_gang_clocking_directory",
+      "breakpoints": true
+    }
+  ]
+}

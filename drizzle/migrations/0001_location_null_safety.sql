@@ -1,0 +1,1 @@
+ALTER FUNCTION public.ops_distance(double precision,double precision,double precision,double precision) STRICT;
