@@ -1,0 +1,15 @@
+alter default privileges in schema public grant DELETE on tables to anon;
+alter default privileges in schema public grant DELETE on tables to authenticated;
+alter default privileges in schema public grant DELETE on tables to service_role;
+alter default privileges in schema public grant EXECUTE on functions to anon;
+alter default privileges in schema public grant EXECUTE on functions to authenticated;
+alter default privileges in schema public grant EXECUTE on functions to service_role;
+alter default privileges in schema public grant INSERT on tables to anon;
+alter default privileges in schema public grant INSERT on tables to authenticated;
+alter default privileges in schema public grant INSERT on tables to service_role;
+alter default privileges in schema public grant SELECT on tables to anon;
+alter default privileges in schema public grant SELECT on tables to authenticated;
+alter default privileges in schema public grant SELECT on tables to service_role;
+alter default privileges in schema public grant UPDATE on tables to anon;
+alter default privileges in schema public grant UPDATE on tables to authenticated;
+alter default privileges in schema public grant UPDATE on tables to service_role;
